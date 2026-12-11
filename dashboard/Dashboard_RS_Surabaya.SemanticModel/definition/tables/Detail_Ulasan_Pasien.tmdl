@@ -1,0 +1,201 @@
+table Detail_Ulasan_Pasien
+	lineageTag: 6a0e7ce1-6569-5fc6-8503-c09c4df17bde
+
+	measure 'Total Ulasan' = COUNTROWS('Detail_Ulasan_Pasien')
+		formatString: #,0
+		lineageTag: d1423634-29fd-5214-b744-4959c10a24b1
+
+	measure 'Ulasan Positif' = CALCULATE([Total Ulasan], 'Detail_Ulasan_Pasien'[label_sentimen] = "positif")
+		formatString: #,0
+		lineageTag: 1dcf75c0-3d9a-5d9c-b0b7-f79f12dd1759
+
+	measure 'Ulasan Negatif' = CALCULATE([Total Ulasan], 'Detail_Ulasan_Pasien'[label_sentimen] = "negatif")
+		formatString: #,0
+		lineageTag: 2b7590d1-756e-51f8-addd-855bce30b02e
+
+	measure 'Ulasan Netral' = CALCULATE([Total Ulasan], 'Detail_Ulasan_Pasien'[label_sentimen] = "netral")
+		formatString: #,0
+		lineageTag: a4719a75-e166-5712-9b2d-1700e454c24e
+
+	measure '% Ulasan Positif' = DIVIDE([Ulasan Positif], [Total Ulasan])
+		formatString: 0.0%
+		lineageTag: 05f9c02c-b1a7-5d13-a7f7-d9fb34311e61
+
+	measure '% Ulasan Negatif' = DIVIDE([Ulasan Negatif], [Total Ulasan])
+		formatString: 0.0%
+		lineageTag: 1baaec76-011e-54a4-8714-889396da8893
+
+	measure 'Net Sentiment Score' = DIVIDE([Ulasan Positif] - [Ulasan Negatif], [Total Ulasan])
+		formatString: +0.000;-0.000;0.000
+		lineageTag: 3c15b16d-e047-5181-ac5a-05ef0846756d
+
+	measure 'Rata Skor Sentimen AI' = AVERAGE('Detail_Ulasan_Pasien'[skor_sentimen])
+		formatString: +0.000;-0.000;0.000
+		lineageTag: 78d0d7bf-ef94-5846-ba03-274f63350637
+
+	measure 'Rata Bintang' = AVERAGE('Detail_Ulasan_Pasien'[rating_bintang])
+		formatString: 0.00
+		lineageTag: d81e58d4-fcec-56e5-9cfb-8b45e92c9824
+
+	measure 'Jumlah Rumah Sakit' = DISTINCTCOUNT('Detail_Ulasan_Pasien'[nama_rumah_sakit])
+		formatString: #,0
+		lineageTag: e4def8b7-095c-5601-8488-240bb2dc5551
+
+	column fact_id
+		dataType: int64
+		lineageTag: 56492e2b-00ca-5cb0-b902-23af9a3f848a
+		summarizeBy: none
+		sourceColumn: fact_id
+
+		annotation SummarizationSetBy = User
+
+	column nama_rumah_sakit
+		dataType: string
+		lineageTag: 30e8bb0d-c85f-53be-8892-bd172e7948af
+		summarizeBy: none
+		sourceColumn: nama_rumah_sakit
+
+	column tipe_rs
+		dataType: string
+		lineageTag: 973645a9-339c-512a-8870-40393e6c792f
+		summarizeBy: none
+		sourceColumn: tipe_rs
+
+	column kelas_rs
+		dataType: string
+		lineageTag: a3fcea8e-0752-53fa-afff-7decb610318a
+		summarizeBy: none
+		sourceColumn: kelas_rs
+
+	column kecamatan
+		dataType: string
+		lineageTag: 1a19953d-0775-576c-8d3d-2f73dd1034ac
+		summarizeBy: none
+		sourceColumn: kecamatan
+
+	column rating_bintang
+		dataType: int64
+		lineageTag: b588d64d-def3-53b1-9299-b722e06b2cfe
+		summarizeBy: none
+		sourceColumn: rating_bintang
+
+		annotation SummarizationSetBy = User
+
+	column tanggal_ulasan
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: d1f08baf-655e-56a3-9af9-450f38b696b1
+		summarizeBy: none
+		sourceColumn: tanggal_ulasan
+
+		variation Variation
+			isDefault
+			relationship: d3fed45c-ed06-477c-8c06-ceaf241f3581
+			defaultHierarchy: LocalDateTable_dc0934e1-4a16-4667-a936-3a44f7328a2b.'Date Hierarchy'
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column pengulas
+		dataType: string
+		lineageTag: 38c78dfa-5b46-583e-a8e7-b4f8d9689a81
+		summarizeBy: none
+		sourceColumn: pengulas
+
+	column ulasan_asli
+		dataType: string
+		lineageTag: a05854c0-c453-5d0b-8042-38d28ee1e1b1
+		summarizeBy: none
+		sourceColumn: ulasan_asli
+
+	column label_sentimen
+		dataType: string
+		lineageTag: bcb4a0db-f94f-516b-9f6b-11f009572b4b
+		summarizeBy: none
+		sourceColumn: label_sentimen
+
+	column skor_sentimen
+		dataType: double
+		lineageTag: e3658864-2675-5999-81d1-6af108a17c77
+		summarizeBy: none
+		sourceColumn: skor_sentimen
+
+		annotation SummarizationSetBy = User
+
+	column kategori_aspek
+		dataType: string
+		lineageTag: b17309db-cf3e-5b66-9873-0ac09d259728
+		summarizeBy: none
+		sourceColumn: kategori_aspek
+
+	column ringkasan_ai
+		dataType: string
+		lineageTag: dfd173f4-354d-5f4a-b643-2f2531115420
+		summarizeBy: none
+		sourceColumn: ringkasan_ai
+
+	column dianalisis_pada
+		dataType: dateTime
+		lineageTag: 4c9b8db0-7d8b-5110-9277-87769d62e2f5
+		summarizeBy: none
+		sourceColumn: dianalisis_pada
+
+		variation Variation
+			isDefault
+			relationship: fd4dc401-2535-492a-ad62-d30b40aad153
+			defaultHierarchy: LocalDateTable_03b8db62-9f22-4330-bacf-a36898b2e230.'Date Hierarchy'
+
+	column aspek_label
+		dataType: string
+		lineageTag: 42ef8e7c-60fa-56e5-89aa-4d32a86cb986
+		summarizeBy: none
+		sourceColumn: aspek_label
+
+	column sentimen_label
+		dataType: string
+		lineageTag: cdd6e29e-b174-54b4-875f-6c6f13a4367c
+		summarizeBy: none
+		sourceColumn: sentimen_label
+
+	partition Detail_Ulasan_Pasien = m
+		mode: import
+		source =
+				let
+					Source = Excel.Workbook(File.Contents("D:/fp big data/fp_bigdata/data_export/dataset_powerbi_ready.xlsx"), null, true),
+					Sheet = Source{[Item="Detail_Ulasan_Pasien",Kind="Sheet"]}[Data],
+					Promoted = Table.PromoteHeaders(Sheet, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Promoted, {
+						{"fact_id", Int64.Type},
+						{"nama_rumah_sakit", type text},
+						{"tipe_rs", type text},
+						{"kelas_rs", type text},
+						{"kecamatan", type text},
+						{"rating_bintang", Int64.Type},
+						{"tanggal_ulasan", type date},
+						{"pengulas", type text},
+						{"ulasan_asli", type text},
+						{"label_sentimen", type text},
+						{"skor_sentimen", type number},
+						{"kategori_aspek", type text},
+						{"ringkasan_ai", type text},
+						{"dianalisis_pada", type datetime}
+					}),
+					WithAspek = Table.AddColumn(Typed, "aspek_label", each
+						if [kategori_aspek] = "pelayanan_nakes" then "Pelayanan Nakes"
+						else if [kategori_aspek] = "kebersihan_fasilitas" then "Kebersihan & Fasilitas"
+						else if [kategori_aspek] = "biaya_administrasi" then "Biaya & Administrasi"
+						else if [kategori_aspek] = "antrean_bpjs" then "Antrean & BPJS"
+						else if [kategori_aspek] = "farmasi_obat" then "Farmasi & Obat"
+						else "Lainnya",
+						type text
+					),
+					WithSentimen = Table.AddColumn(WithAspek, "sentimen_label", each
+						if [label_sentimen] = "positif" then "Positif"
+						else if [label_sentimen] = "negatif" then "Negatif"
+						else "Netral",
+						type text
+					)
+				in
+					WithSentimen
+
+	annotation PBI_ResultType = Table
+

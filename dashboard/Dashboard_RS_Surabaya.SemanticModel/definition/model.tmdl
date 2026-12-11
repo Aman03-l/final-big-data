@@ -1,0 +1,22 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: id-ID
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["Ringkasan_RS","Detail_Ulasan_Pasien"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Ringkasan_RS
+ref table Detail_Ulasan_Pasien
+ref table DateTableTemplate_beec89a4-fefc-40cd-be8c-2d84b9fb6597
+ref table LocalDateTable_dc0934e1-4a16-4667-a936-3a44f7328a2b
+ref table LocalDateTable_03b8db62-9f22-4330-bacf-a36898b2e230
+
+ref cultureInfo en-US
+

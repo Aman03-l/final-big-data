@@ -1,0 +1,312 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.5.0/schema.json",
+  "name": "p3_table_detail",
+  "position": {
+    "x": 20,
+    "y": 146,
+    "z": 600,
+    "width": 1240,
+    "height": 558,
+    "tabOrder": 600
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Detail_Ulasan_Pasien"
+                    }
+                  },
+                  "Property": "nama_rumah_sakit"
+                }
+              },
+              "queryRef": "Detail_Ulasan_Pasien.nama_rumah_sakit",
+              "nativeQueryRef": "Rumah Sakit",
+              "displayName": "Rumah Sakit"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Detail_Ulasan_Pasien"
+                    }
+                  },
+                  "Property": "pengulas"
+                }
+              },
+              "queryRef": "Detail_Ulasan_Pasien.pengulas",
+              "nativeQueryRef": "Pengulas",
+              "displayName": "Pengulas"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Detail_Ulasan_Pasien"
+                    }
+                  },
+                  "Property": "rating_bintang"
+                }
+              },
+              "queryRef": "Detail_Ulasan_Pasien.rating_bintang",
+              "nativeQueryRef": "Bintang",
+              "displayName": "Bintang"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Detail_Ulasan_Pasien"
+                    }
+                  },
+                  "Property": "sentimen_label"
+                }
+              },
+              "queryRef": "Detail_Ulasan_Pasien.sentimen_label",
+              "nativeQueryRef": "Sentimen",
+              "displayName": "Sentimen"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Detail_Ulasan_Pasien"
+                    }
+                  },
+                  "Property": "skor_sentimen"
+                }
+              },
+              "queryRef": "Detail_Ulasan_Pasien.skor_sentimen",
+              "nativeQueryRef": "Skor AI",
+              "displayName": "Skor AI"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Detail_Ulasan_Pasien"
+                    }
+                  },
+                  "Property": "aspek_label"
+                }
+              },
+              "queryRef": "Detail_Ulasan_Pasien.aspek_label",
+              "nativeQueryRef": "Aspek",
+              "displayName": "Aspek"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Detail_Ulasan_Pasien"
+                    }
+                  },
+                  "Property": "ringkasan_ai"
+                }
+              },
+              "queryRef": "Detail_Ulasan_Pasien.ringkasan_ai",
+              "nativeQueryRef": "Ringkasan AI",
+              "displayName": "Ringkasan AI"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Detail_Ulasan_Pasien"
+                    }
+                  },
+                  "Property": "tanggal_ulasan"
+                }
+              },
+              "queryRef": "Detail_Ulasan_Pasien.tanggal_ulasan",
+              "nativeQueryRef": "Tanggal",
+              "displayName": "Tanggal"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Detail_Ulasan_Pasien"
+                  }
+                },
+                "Property": "tanggal_ulasan"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "columnHeaders": [
+        {
+          "properties": {
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#0F1B2D'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "fontColorPrimary": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#0F1B2D'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E2E8F0'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

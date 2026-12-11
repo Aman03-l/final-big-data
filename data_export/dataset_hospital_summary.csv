@@ -1,0 +1,22 @@
+﻿nama_rumah_sakit,tipe_rs,kelas_rs,kecamatan,total_ulasan,rata_rata_bintang,rata_skor_sentimen,ulasan_positif,ulasan_netral,ulasan_negatif,persentase_positif,persentase_negatif
+RS Royal Surabaya,RSU,B,Tenggilis Mejoyo,23,5.0,0.8552,23,0,0,100.0,0.0
+RSGM Nala Husada,RS Khusus Gigi & Mulut,B,Sukolilo,23,4.91,0.803,22,1,0,95.65,0.0
+RS Husada Utama,RSU,B,Tambaksari,22,4.82,0.7859,21,0,1,95.45,4.55
+RSIA Kendangsari MERR,RS Khusus Ibu & Anak,C,Mulyorejo,22,4.82,0.7859,21,0,1,95.45,4.55
+RS Mitra Keluarga Kenjeran,RSU,C,Mulyorejo,22,4.86,0.77,20,1,1,90.91,4.55
+RSIA Pura Raharja,RS Khusus Ibu & Anak,C,Gubeng,23,4.65,0.7478,21,0,2,91.3,8.7
+RSUD Eka Candrarini,RSU,C,Rungkut,22,4.68,0.6655,19,1,2,86.36,9.09
+RS Bedah Manyar Medical Centre,RS Khusus Bedah,B,Mulyorejo,22,4.55,0.625,19,0,3,86.36,13.64
+RS Onkologi Surabaya,RS Khusus Kanker,C,Sukolilo,18,4.44,0.5983,15,0,3,83.33,16.67
+RSUD Haji Provinsi Jawa Timur,RSU,B,Sukolilo,23,4.39,0.5739,18,2,3,78.26,13.04
+RSGM Universitas Airlangga,RS Khusus Gigi & Mulut,,Tambaksari,17,4.41,0.5159,14,0,3,82.35,17.65
+RS UBAYA,RSU,,Tenggilis Mejoyo,18,4.17,0.4528,13,0,5,72.22,27.78
+RSIA Putri Surabaya,RS Khusus Ibu & Anak,C,Sukolilo,17,4.06,0.4424,13,0,4,76.47,23.53
+RS Premier Surabaya,RSU,B,Sukolilo,21,4.05,0.431,16,0,5,76.19,23.81
+RS Jiwa Menur,RS Khusus Jiwa,A,Gubeng,21,4.1,0.3829,15,1,5,71.43,23.81
+Siloam Hospitals Surabaya,RSU,B,Gubeng,21,3.67,0.1986,13,0,8,61.9,38.1
+RSIA Kendangsari,RS Khusus Ibu & Anak,C,Tenggilis Mejoyo,19,3.32,0.13,11,0,8,57.89,42.11
+RSIA Ferina,RS Khusus Ibu & Anak,C,Gubeng,12,3.25,0.0125,5,1,6,41.67,50.0
+RSUD Dr. Soetomo,RSU,A,Gubeng,25,3.24,-0.09,9,5,11,36.0,44.0
+RS Gotong Royong,RSU,D,Sukolilo,20,2.85,-0.1585,8,1,11,40.0,55.0
+RS Universitas Airlangga (RSUA),RSU,B,Mulyorejo,17,1.94,-0.7176,1,0,16,5.88,94.12

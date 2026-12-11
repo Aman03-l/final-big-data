@@ -1,0 +1,9 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/pagesMetadata/1.1.0/schema.json",
+  "pageOrder": [
+    "page1_ringkasan_eksekutif",
+    "page2_akar_masalah",
+    "page3_detail_ulasan"
+  ],
+  "activePageName": "page1_ringkasan_eksekutif"
+}

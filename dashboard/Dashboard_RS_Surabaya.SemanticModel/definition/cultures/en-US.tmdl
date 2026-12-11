@@ -1,0 +1,440 @@
+cultureInfo en-US
+
+	linguisticMetadata =
+			{
+			  "Version": "2.0.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "ringkasan_rs.nama_singkat": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Ringkasan_RS",
+			          "ConceptualProperty": "nama_singkat"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Rumah Sakit": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "ringkasan_rs.kecamatan": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Ringkasan_RS",
+			          "ConceptualProperty": "kecamatan"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Kecamatan": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "ringkasan_rs.tipe_rs": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Ringkasan_RS",
+			          "ConceptualProperty": "tipe_rs"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Jenis RS": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "ringkasan_rs.nama_rumah_sakit": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Ringkasan_RS",
+			          "ConceptualProperty": "nama_rumah_sakit"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Rumah Sakit": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "detail_ulasan_pasien.net_sentiment_score": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Detail_Ulasan_Pasien",
+			          "ConceptualProperty": "Net Sentiment Score"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Net Sentiment Score": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "detail_ulasan_pasien.total_ulasan": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Detail_Ulasan_Pasien",
+			          "ConceptualProperty": "Total Ulasan"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Total Ulasan": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Jumlah Ulasan": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "detail_ulasan_pasien.sentimen_label": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Detail_Ulasan_Pasien",
+			          "ConceptualProperty": "sentimen_label"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Sentimen": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "detail_ulasan_pasien.ulasan_negatif": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Detail_Ulasan_Pasien",
+			          "ConceptualProperty": "% Ulasan Negatif"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% Ulasan Negatif": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "detail_ulasan_pasien.ulasan_positif": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Detail_Ulasan_Pasien",
+			          "ConceptualProperty": "% Ulasan Positif"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% Ulasan Positif": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "detail_ulasan_pasien.aspek_label": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Detail_Ulasan_Pasien",
+			          "ConceptualProperty": "aspek_label"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Aspek": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Kategori Aspek": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "detail_ulasan_pasien.rata_skor_sentimen_ai": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Detail_Ulasan_Pasien",
+			          "ConceptualProperty": "Rata Skor Sentimen AI"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Rata Skor Sentimen AI": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Rata Skor AI": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "detail_ulasan_pasien.ulasan_negatif1": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Detail_Ulasan_Pasien",
+			          "ConceptualProperty": "Ulasan Negatif"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Ulasan Negatif": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "detail_ulasan_pasien.rata_bintang": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Detail_Ulasan_Pasien",
+			          "ConceptualProperty": "Rata Bintang"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Rata Bintang": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "detail_ulasan_pasien.nama_rumah_sakit": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Detail_Ulasan_Pasien",
+			          "ConceptualProperty": "nama_rumah_sakit"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Rumah Sakit": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "detail_ulasan_pasien.pengulas": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Detail_Ulasan_Pasien",
+			          "ConceptualProperty": "pengulas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Pengulas": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "detail_ulasan_pasien.rating_bintang": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Detail_Ulasan_Pasien",
+			          "ConceptualProperty": "rating_bintang"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Bintang": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "detail_ulasan_pasien.skor_sentimen": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Detail_Ulasan_Pasien",
+			          "ConceptualProperty": "skor_sentimen"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Skor AI": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "detail_ulasan_pasien.ringkasan_ai": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Detail_Ulasan_Pasien",
+			          "ConceptualProperty": "ringkasan_ai"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Ringkasan AI": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "detail_ulasan_pasien.tanggal_ulasan": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Detail_Ulasan_Pasien",
+			          "ConceptualProperty": "tanggal_ulasan"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Tanggal": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    }
+			  }
+			}
+		contentType: json
+

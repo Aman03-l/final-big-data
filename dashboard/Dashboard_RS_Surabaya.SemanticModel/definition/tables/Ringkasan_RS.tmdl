@@ -1,0 +1,138 @@
+table Ringkasan_RS
+	lineageTag: f0cb9455-f998-522b-88ae-e4ea65512eaa
+
+	column nama_rumah_sakit
+		dataType: string
+		isKey
+		lineageTag: 74700376-99fe-5a41-a802-881cffc693ee
+		summarizeBy: none
+		sourceColumn: nama_rumah_sakit
+
+	column tipe_rs
+		dataType: string
+		lineageTag: dd33ef02-a32e-549f-aa57-60d949ac72c4
+		summarizeBy: none
+		sourceColumn: tipe_rs
+
+	column kelas_rs
+		dataType: string
+		lineageTag: a455b089-031d-5dbc-a48d-e27f84216928
+		summarizeBy: none
+		sourceColumn: kelas_rs
+
+	column kecamatan
+		dataType: string
+		lineageTag: bd919a7a-9407-5dcb-ae3b-90b53cb2a5f3
+		summarizeBy: none
+		sourceColumn: kecamatan
+
+	column total_ulasan
+		dataType: int64
+		lineageTag: 80db0a64-d78f-5a1a-8b31-24afaf51ed95
+		summarizeBy: none
+		sourceColumn: total_ulasan
+
+	column rata_rata_bintang
+		dataType: double
+		lineageTag: 61a5899a-207e-54e3-a1ad-5eb7e941b261
+		summarizeBy: none
+		sourceColumn: rata_rata_bintang
+
+	column rata_skor_sentimen
+		dataType: double
+		lineageTag: 68518c79-41fc-513d-848f-c5e0405476e1
+		summarizeBy: none
+		sourceColumn: rata_skor_sentimen
+
+	column ulasan_positif
+		dataType: int64
+		lineageTag: a2edb1a5-2de7-5615-b48d-aee02b4ddf40
+		summarizeBy: none
+		sourceColumn: ulasan_positif
+
+	column ulasan_netral
+		dataType: int64
+		lineageTag: 8f92b8eb-7d4a-5da1-bc06-8edb485b8bc9
+		summarizeBy: none
+		sourceColumn: ulasan_netral
+
+	column ulasan_negatif
+		dataType: int64
+		lineageTag: ce8e41d6-3cc4-53ea-baf2-2067acc5c2f4
+		summarizeBy: none
+		sourceColumn: ulasan_negatif
+
+	column persentase_positif
+		dataType: double
+		lineageTag: b61e54f9-dcda-551c-92a9-641a89edf6d4
+		summarizeBy: none
+		sourceColumn: persentase_positif
+
+	column persentase_negatif
+		dataType: double
+		lineageTag: 0d53c755-012e-5e02-b8a5-3f8694a4cce1
+		summarizeBy: none
+		sourceColumn: persentase_negatif
+
+	column nama_singkat
+		dataType: string
+		lineageTag: 88852a8b-9e77-52a5-b38a-c9e64931b9c5
+		summarizeBy: none
+		sourceColumn: nama_singkat
+
+	partition Ringkasan_RS = m
+		mode: import
+		source =
+				let
+					Source = Excel.Workbook(File.Contents("D:/fp big data/fp_bigdata/data_export/dataset_powerbi_ready.xlsx"), null, true),
+					Sheet = Source{[Item="Ringkasan_RS",Kind="Sheet"]}[Data],
+					Promoted = Table.PromoteHeaders(Sheet, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Promoted, {
+						{"nama_rumah_sakit", type text},
+						{"tipe_rs", type text},
+						{"kelas_rs", type text},
+						{"kecamatan", type text},
+						{"total_ulasan", Int64.Type},
+						{"rata_rata_bintang", type number},
+						{"rata_skor_sentimen", type number},
+						{"ulasan_positif", Int64.Type},
+						{"ulasan_netral", Int64.Type},
+						{"ulasan_negatif", Int64.Type},
+						{"persentase_positif", type number},
+						{"persentase_negatif", type number}
+					}),
+					LookupList = {
+							{"RSUD Dr. Soetomo", "RSUD Dr. Soetomo"},
+							{"Siloam Hospitals Surabaya", "Siloam Hospitals"},
+							{"RS Jiwa Menur", "RS Jiwa Menur"},
+							{"RSIA Pura Raharja", "RSIA Pura Raharja"},
+							{"RSIA Ferina", "RSIA Ferina"},
+							{"RSUD Haji Provinsi Jawa Timur", "RSUD Haji Jatim"},
+							{"RS Premier Surabaya", "RS Premier"},
+							{"RS Gotong Royong", "RS Gotong Royong"},
+							{"RS Onkologi Surabaya", "RS Onkologi"},
+							{"RSGM Nala Husada", "RSGM Nala Husada"},
+							{"RSIA Putri Surabaya", "RSIA Putri"},
+							{"RS Universitas Airlangga (RSUA)", "RSUA"},
+							{"RS Mitra Keluarga Kenjeran", "Mitra Keluarga Kenjeran"},
+							{"RS Bedah Manyar Medical Centre", "RS Bedah Manyar"},
+							{"RSIA Kendangsari MERR", "RSIA Kendangsari MERR"},
+							{"RS Husada Utama", "RS Husada Utama"},
+							{"RSGM Universitas Airlangga", "RSGM Unair"},
+							{"RS Royal Surabaya", "RS Royal"},
+							{"RSIA Kendangsari", "RSIA Kendangsari"},
+							{"RS UBAYA", "RS UBAYA"},
+							{"RSUD Eka Candrarini", "RSUD Eka Candrarini"}
+					},
+					WithShortName = Table.AddColumn(Typed, "nama_singkat", each
+						let
+							Matched = List.Select(LookupList, (pair) => pair{0} = [nama_rumah_sakit])
+						in
+							if List.Count(Matched) > 0 then Matched{0}{1} else [nama_rumah_sakit],
+						type text
+					)
+				in
+					WithShortName
+
+	annotation PBI_ResultType = Table
+

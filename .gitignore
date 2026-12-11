@@ -1,0 +1,53 @@
+# ============================================================
+#  RAHASIA — JANGAN PERNAH DI-COMMIT
+# ============================================================
+.env
+.env.*
+!.env.example
+
+# ============================================================
+#  Data sensitif / mesin-spesifik
+# ============================================================
+# Sesi login Google (cookie) — jangan pernah dibagikan
+.browser_profile/
+
+# Kunci evaluasi buta (berisi label asli untuk pembanding)
+data_export/eval/blind_sample_key_PRIVATE.csv
+
+# Credential n8n hasil `scripts/setup_n8n_credentials.py` (berisi token asli)
+workflows/credentials/
+
+# Cache & pengaturan lokal Power BI (ditulis ulang tiap buka Desktop)
+**/*.SemanticModel/.pbi/cache.abf
+**/*.SemanticModel/.pbi/localSettings.json
+**/*.Report/.pbi/localSettings.json
+**/*.pbix
+
+# ============================================================
+#  Python
+# ============================================================
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# ============================================================
+#  Log & backup
+# ============================================================
+logs/*.log
+*.log
+Backups/
+*.zip
+
+# ============================================================
+#  OS / editor
+# ============================================================
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+sample_test_*.json

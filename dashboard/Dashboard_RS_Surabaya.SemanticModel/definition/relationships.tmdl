@@ -1,0 +1,14 @@
+relationship 532ca212-23b7-585e-9f8d-cb74bacf548e
+	fromColumn: Detail_Ulasan_Pasien.nama_rumah_sakit
+	toColumn: Ringkasan_RS.nama_rumah_sakit
+
+relationship d3fed45c-ed06-477c-8c06-ceaf241f3581
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Detail_Ulasan_Pasien.tanggal_ulasan
+	toColumn: LocalDateTable_dc0934e1-4a16-4667-a936-3a44f7328a2b.Date
+
+relationship fd4dc401-2535-492a-ad62-d30b40aad153
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Detail_Ulasan_Pasien.dianalisis_pada
+	toColumn: LocalDateTable_03b8db62-9f22-4330-bacf-a36898b2e230.Date
+

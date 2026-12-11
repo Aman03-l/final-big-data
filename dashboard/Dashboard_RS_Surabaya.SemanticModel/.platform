@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Dashboard_RS_Surabaya"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "26cf920d-3de5-51aa-90a3-68f666c9102e"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Dashboard_RS_Surabaya"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "499762f9-47ed-5994-8f39-2c83d671bd74"
+  }
+}
